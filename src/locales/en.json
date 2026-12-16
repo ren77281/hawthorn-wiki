@@ -1,0 +1,276 @@
+{
+  "$schema": "../../docs/home.schema.json",
+  "site": {
+    "name": "Hawthorn Wiki",
+    "shortName": "Hawthorn",
+    "description": "Independent Hawthorn Wiki and guides for Windermere Valley species, co-op multiplayer, villagers, farming, crafting, seasons, and Early Access updates.",
+    "tagline": "Guides, species, crafting, and Early Access updates for Hawthorn",
+    "legalNotice": "Hawthorn Wiki is an independent fan-made guide site. Not affiliated with or endorsed by NEARstudios."
+  },
+  "nav": {
+    "home": "Home",
+    "guides": "Guides",
+    "species": "Species",
+    "villagers": "Villagers",
+    "crafting": "Crafting",
+    "updates": "Updates",
+    "toggleTheme": "Toggle theme",
+    "menu": "Menu",
+    "close": "Close",
+    "search": "Search",
+    "language": "Language"
+  },
+  "search": {
+    "placeholder": "Search the wiki...",
+    "noResults": "No matches found"
+  },
+  "shared": {
+    "lastUpdated": "Last updated",
+    "publishedOn": "Published",
+    "noArticles": "No articles yet. Check back soon!",
+    "defaultListDescription": "Browse every {title} article — source-aware guides, current updates, and practical references in one place.",
+    "relatedArticles": "Related Articles",
+    "onThisPage": "On this page",
+    "browseAll": "Browse all",
+    "viewAll": "View all",
+    "commentsHeading": "Comments",
+    "share": "Share",
+    "copyLink": "Copy link",
+    "copied": "Copied!",
+    "consentText": "We use cookies for analytics and ads to keep this site free.",
+    "accept": "Accept",
+    "decline": "Decline",
+    "consentTitle": "Cookies",
+    "bossCard": {
+      "title": "Boss Overview",
+      "hp": "HP",
+      "weakness": "Weakness",
+      "resistant": "Resistant",
+      "location": "Location",
+      "level": "Rec. Level"
+    },
+    "codesTable": {
+      "active": "Active Codes",
+      "expired": "Expired Codes",
+      "reward": "Reward",
+      "expires": "Expires",
+      "source": "Source",
+      "code": "Code"
+    },
+    "codesFaq": [
+      {
+        "question": "How do I redeem codes?",
+        "answer": "Open the game, click the settings gear in the top-right, paste your code into the Redeem Code field, and confirm. Codes are case-sensitive."
+      },
+      {
+        "question": "Why do codes stop working?",
+        "answer": "Codes expire on a schedule set by the developer (usually monthly or tied to update milestones), and some are one-per-account. This page is re-tested regularly."
+      },
+      {
+        "question": "How often are new codes released?",
+        "answer": "New codes typically arrive with each major game update. Bookmark this page and check back after every patch."
+      },
+      {
+        "question": "Do codes expire?",
+        "answer": "Yes — most codes have an expiry date, shown next to each code. Expired codes move to the expired table below."
+      }
+    ],
+    "possiblyOutdated": "This guide was last checked on",
+    "outdatedNote": "— the game may have changed since. Some details could be out of date.",
+    "prevArticle": "Previous",
+    "nextArticle": "Next",
+    "minuteRead": "min read",
+    "wasThisHelpful": "Was this helpful?",
+    "feedbackThanks": "Thanks for the feedback!",
+    "sponsoredLabel": "Sponsored",
+    "relatedVideos": "Related videos",
+    "gallery": "Gallery",
+    "gameVersion": "Game version",
+    "allTags": "All Tags",
+    "tagsIndexDescription": "Browse all articles by topic.",
+    "articlesCount": "articles",
+    "recentTitle": "Recent Updates",
+    "recentDescription": "The latest articles and updates across the wiki, newest first.",
+    "sponsorTitle": "Support this wiki",
+    "sponsorText": "If these guides helped you, consider supporting the site.",
+    "sponsorButton": "Support us",
+    "notFoundSearchHint": "Try searching the wiki instead.",
+    "notFoundPopular": "Popular pages",
+    "galleryLabels": {
+      "close": "Close",
+      "prev": "Previous image",
+      "next": "Next image"
+    },
+    "quickAnswer": "Quick Answer",
+    "skipToContent": "Skip to content",
+    "tapToCopy": "Tap to copy",
+    "open": "Open",
+    "playVideo": "Play video",
+    "closeAd": "Close ad",
+    "adLabel": "Advertisement",
+    "codesFaqTitle": "Codes FAQ",
+    "toggleTheme": "Toggle theme",
+    "fallbackNotice": "English fallback",
+    "copyQuickAnswer": "Copy quick answer",
+    "feedbackYes": "Yes",
+    "feedbackNo": "No",
+    "breadcrumbAria": "Breadcrumb",
+    "paginationAria": "Article pagination"
+  },
+  "overview": {
+    "guides": {
+      "overviewTitle": "Hawthorn Guides",
+      "overviewDescription": "Practical Hawthorn walkthroughs for Windermere Valley beginners, co-op multiplayer, seasonal survival, biomes, PC requirements, and FAQs."
+    },
+    "species": {
+      "overviewTitle": "Hawthorn Species",
+      "overviewDescription": "Playable woodland animal and fairy creature guides covering species traits, traversal strengths, and character creation choices."
+    },
+    "villagers": {
+      "overviewTitle": "Hawthorn Villagers",
+      "overviewDescription": "NPC recruitment, relationships, village roles, and task delegation guides for rebuilding your Windermere Valley trading post."
+    },
+    "crafting": {
+      "overviewTitle": "Hawthorn Crafting & Farming",
+      "overviewDescription": "Source-verified references for farming crops, fishing, foraging, tools, furnishings, and village construction in Hawthorn."
+    },
+    "updates": {
+      "overviewTitle": "Hawthorn Updates",
+      "overviewDescription": "Early Access Prologue launch details, official roadmap chapters, playtest notes, and patch updates from NEARstudios."
+    }
+  },
+  "home": {
+    "meta": {
+      "title": "Hawthorn Wiki: Guides, Species, Villagers & Crafting",
+      "description": "Independent Hawthorn Wiki and guides for Windermere Valley species, co-op multiplayer, villagers, farming, crafting, seasons, and Early Access updates.",
+      "watermark": "Hawthorn"
+    },
+    "updates": {
+      "badge": "Fresh",
+      "title": "Recent updates"
+    },
+    "popular": {
+      "badge": "Popular",
+      "title": "Most read",
+      "quickLinks": [
+        {
+          "label": "Release Date & Roadmap",
+          "href": "/updates/release-date-early-access-roadmap"
+        },
+        {
+          "label": "Co-Op Multiplayer",
+          "href": "/guides/coop-multiplayer-guide"
+        },
+        {
+          "label": "Playable Species",
+          "href": "/species/playable-species-guide"
+        }
+      ]
+    },
+    "closingCta": {
+      "title": "Prepare for Windermere Valley",
+      "description": "Bookmark Hawthorn Wiki ahead of the January 21, 2027 Early Access Prologue launch.",
+      "primary": {
+        "label": "Browse guides",
+        "href": "/guides"
+      },
+      "secondary": {
+        "label": "Steam page",
+        "href": "https://store.steampowered.com/app/3078150/Hawthorn/"
+      }
+    },
+    "hero": {
+      "badge": "Hawthorn",
+      "title": "Hawthorn Wiki",
+      "description": "Independent, source-verified guides for playable species, 4-player co-op, village building, farming, crafting, seasons, and Early Access updates.",
+      "ctaPrimary": {
+        "label": "Beginner guide",
+        "href": "/guides/beginner-guide"
+      },
+      "ctaSecondary": {
+        "label": "Release roadmap",
+        "href": "/updates/release-date-early-access-roadmap"
+      }
+    },
+    "start": {
+      "badge": "Quick start",
+      "title": "New here?",
+      "cards": [
+        {
+          "title": "Release Date & EA Prologue",
+          "description": "Confirmed January 21, 2027 Steam Early Access launch window and chapter roadmap.",
+          "icon": "lucide:newspaper",
+          "href": "/updates/release-date-early-access-roadmap"
+        },
+        {
+          "title": "Playable Species",
+          "description": "Compare woodland species like Mice, Owls, and Otters and how traversal traits work.",
+          "icon": "lucide:sparkles",
+          "href": "/species/playable-species-guide"
+        },
+        {
+          "title": "Co-Op & Multiplayer",
+          "description": "Learn how solo play, online co-op, and LAN co-op work with up to 4 players.",
+          "icon": "lucide:users",
+          "href": "/guides/coop-multiplayer-guide"
+        },
+        {
+          "title": "Farming & Crafting",
+          "description": "Review foraging, crops, fishing, tools, and village building systems.",
+          "icon": "lucide:hammer",
+          "href": "/crafting/farming-fishing-crafting-basics"
+        }
+      ]
+    },
+    "explore": {
+      "title": "Explore",
+      "description": "Content modules",
+      "modules": [
+        {
+          "order": 1,
+          "name": "Get ready for Hawthorn Early Access",
+          "description": "Review confirmed launch systems before stepping into Windermere Valley.",
+          "href": "/guides/beginner-guide",
+          "displayType": "steps",
+          "highlights": [
+            {
+              "label": "Step 1",
+              "detail": "Pick your woodland species",
+              "badge": "Species"
+            },
+            {
+              "label": "Step 2",
+              "detail": "Plan solo or 4-player co-op",
+              "badge": "Co-Op"
+            },
+            {
+              "label": "Step 3",
+              "detail": "Rebuild the village with NPCs",
+              "badge": "Village"
+            }
+          ]
+        }
+      ]
+    },
+    "faq": {
+      "title": "FAQ",
+      "description": "Common questions",
+      "items": []
+    }
+  },
+  "footer": {
+    "playGame": "Play Hawthorn",
+    "officialDiscord": "Official Discord",
+    "officialYoutube": "Official YouTube",
+    "officialTwitter": "Official Twitter",
+    "officialReddit": "Official Reddit",
+    "about": "About",
+    "faq": "FAQ",
+    "privacyPolicy": "Privacy Policy",
+    "termsOfService": "Terms of Service",
+    "copyright": "Copyright",
+    "copyrightText": "© 2026 Hawthorn Wiki. All rights reserved.",
+    "community": "Official game",
+    "legal": "Legal"
+  }
+}
